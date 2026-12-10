@@ -1,141 +1,144 @@
 <div align="center">
 
-<img src="./assets/profile-hero.svg" width="100%" alt="Charles Arone R. Alcebar — software development, augmented reality and research, 2025–2026"/>
+<img src="./assets/profile-hero.svg" width="100%" alt="Charles Arone R. Alcebar — developer, AR builder and research co-author"/>
 
-**BS Information Technology · Developer · Research Co-author**
-
-[Portfolio](https://alcebar-charles.vercel.app/) &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/charles0202/) &nbsp; / &nbsp; [Research](https://doi.org/10.9734/ajess/2026/v52i93326) &nbsp; / &nbsp; [Repositories](https://github.com/eywrungg?tab=repositories)
-
-[About](#01--about-me) · [Projects](#02--selected-work) · [Research](#03--research--recognition) · [Stack](#04--my-toolkit) · [Activity](#05--github-activity)
+[**PORTFOLIO**](https://alcebar-charles.vercel.app/) &nbsp; · &nbsp; [**LINKEDIN**](https://www.linkedin.com/in/charles0202/) &nbsp; · &nbsp; [**GUESTBOOK**](https://alcebar-charles.vercel.app/guestbook)
 
 </div>
 
----
+## Explore my world
 
-## 01 / About me
+I'm Charles, a BS Information Technology student at St. Mary's College of Bansalan, Philippines. I build software at the intersection of design, technology and real-world problems.
 
-Hey, I'm **Charles**, an Information Technology student at St. Mary's College of Bansalan in the Philippines.
+**Pick a module to explore my 2025–2026 work.** Each card is clickable.
 
-I enjoy working where software development meets design, research and the physical world. My recent projects range from web storefronts and AI-assisted games to augmented reality navigation and IoT fire-safety prototypes.
+<div align="center">
+<a href="https://alcebar-charles.vercel.app/projects"><img src="./assets/card-ar.svg" width="48%" alt="Gabay: explore my AR navigation project"/></a>
+<a href="https://web-based-imposter-game.vercel.app/"><img src="./assets/card-game.svg" width="48%" alt="Imposter: play my AI-assisted game"/></a>
+<a href="https://alcebar-charles.vercel.app/projects"><img src="./assets/card-iot.svg" width="48%" alt="PyroWatch: explore my IoT fire safety project"/></a>
+<a href="https://doi.org/10.9734/ajess/2026/v52i93326"><img src="./assets/card-research.svg" width="48%" alt="Research: read my 2026 publication"/></a>
+</div>
 
-I like taking an idea from its first interface sketch to a working application, learning what makes it useful, and improving it along the way.
+## 🎮 Mini-game / Find your way
 
-| Focus | What I explore |
-| :--- | :--- |
-| **Software** | Responsive web applications, mobile experiences and REST APIs |
-| **Spatial computing** | AR wayfinding and campus navigation |
-| **Hardware** | Arduino-based IoT and fire safety |
-| **Research** | Programming education and student self-efficacy |
-| **Creative work** | UI design, motion, visual storytelling and interactive interfaces |
+Inspired by **Gabay**, my AR campus navigation project. Can you find the shortest path to the lab?
+
+```text
+             3           2
+    GATE ─────── HALL ─────── LAB
+      │                        │
+      1                        7
+      │                        │
+    GARDEN ────────────────────┘
+```
+
+**Choose your first move:**
+
+[**→ Take the Hall route**](./quest/hall.md) &nbsp; | &nbsp; [**→ Take the Garden route**](./quest/garden.md)
+
+Each choice opens the next step of the game on GitHub. No download or external game service required.
 
 <details>
-<summary><b>Open my developer profile</b></summary>
+<summary><b>How does this relate to Gabay?</b></summary>
+
+Gabay explores AR-assisted wayfinding for campus rooms and destinations. This fictional map demonstrates a small pathfinding problem: the shortest individual step does not always lead to the shortest complete route.
+
+[Restart the challenge](./quest/README.md) · [Explore Gabay](https://alcebar-charles.vercel.app/projects)
+
+</details>
+
+## Developer console
+
+*Tap a command to reveal its output.*
+
+<details>
+<summary><b>▸ whoami</b> — get to know me</summary>
 
 ```typescript
 const charles = {
   username: "eywrungg",
-  basedIn: "Philippines",
-  field: "Information Technology",
+  country: "Philippines",
+  study: "BS Information Technology",
   focus: ["Web", "Mobile", "AR", "IoT"],
   interests: ["AI", "UI/UX", "Research"],
-  approach: "Build, test, learn, iterate.",
-  portfolio: "alcebar-charles.vercel.app"
+  mindset: "Build, test, learn, iterate."
 };
 ```
 
+I enjoy turning ideas into practical applications, from the first interface design to a working system.
+
 </details>
 
-## 02 / Selected work
+<details>
+<summary><b>▸ ls projects/</b> — more things I've built</summary>
 
-*Recent projects from 2025–2026.*
-
-| Project | What I built | Explore |
+| Project | Focus | Explore |
 | :--- | :--- | :--- |
-| **Gabay** · 2026 | Android augmented reality campus navigation for finding rooms and destinations. | [Project showcase](https://alcebar-charles.vercel.app/projects) |
-| **PyroWatch** · 2026 | Mobile companion and IoT fire-safety prototype for monitoring and manual controls. | [Project showcase](https://alcebar-charles.vercel.app/projects) |
-| **Imposter** · 2026 | A pass-the-phone social deduction game with Gemini-assisted word generation. | [Source](https://github.com/eywrungg/Web-Based-IMPOSTER-GAME) · [Play](https://web-based-imposter-game.vercel.app/) |
-| **Torii** · 2026 | A responsive Japan-inspired travel interface and Git branching exercise. | [Source](https://github.com/eywrungg/frontend-enhancement-project) · [Demo](https://frontend-enhancement-project.vercel.app/) |
-| **RELOX** · 2025 | A luxury-watch storefront with React and a Laravel commerce API. | [Frontend](https://github.com/eywrungg/RELOX-COMMERCE-FRONTEND) · [Backend](https://github.com/eywrungg/RELOX-COMMERCE-BACKEND) |
-| **Rick and Morty Field Guide** · 2025 | Laravel API explorer with character browsing, favorites and authentication. | [Source](https://github.com/eywrungg/rickandmorty_api) |
-| **Holy Scripture Explorer** · 2025 | PHP application for searching Bible passages with session-based caching. | [Source](https://github.com/eywrungg/Alcebar-BibleAPI) |
+| RELOX · 2025 | React storefront + Laravel commerce API | [Frontend](https://github.com/eywrungg/RELOX-COMMERCE-FRONTEND) / [API](https://github.com/eywrungg/RELOX-COMMERCE-BACKEND) |
+| Rick and Morty Field Guide · 2025 | Authenticated API explorer | [Source](https://github.com/eywrungg/rickandmorty_api) |
+| Holy Scripture Explorer · 2025 | PHP + public API integration | [Source](https://github.com/eywrungg/Alcebar-BibleAPI) |
+| Imposter · 2026 | TypeScript + Gemini word generation | [Source](https://github.com/eywrungg/Web-Based-IMPOSTER-GAME) |
+| Torii · 2026 | Responsive Japan-inspired travel UI | [Demo](https://frontend-enhancement-project.vercel.app/) |
 
-<details>
-<summary><b>Explore my Bubble experiments</b></summary>
-
-- **Nexcent** — responsive community management landing page.
-- **Porchline** — social feed with posts, comments and member profiles.
-- **RELOX** — low-code commerce experience.
-- **SUBSYNC** — subscription tracking and renewal management.
-
-[Explore the full project archive](https://alcebar-charles.vercel.app/projects)
+[Explore all projects](https://alcebar-charles.vercel.app/projects)
 
 </details>
 
-## 03 / Research & recognition
+<details>
+<summary><b>▸ cat research.md</b> — published research</summary>
 
-**2026 · Published research**
+**Attitude Towards Learning Computer Programming and Programming Self-Efficacy of Bachelor of Science in Information Technology Students**
 
-*Attitude Towards Learning Computer Programming and Programming Self-Efficacy of Bachelor of Science in Information Technology Students*
+First-listed author · Asian Journal of Education and Social Studies, 52(9), 584–594 · 2026.
 
-Co-author · Asian Journal of Education and Social Studies, volume 52, issue 9, pages 584–594.
+Our study found a positive association between students' attitudes toward programming and their confidence in programming tasks (r = 0.456).
 
-[Read the publication ↗](https://doi.org/10.9734/ajess/2026/v52i93326)
+[Read the paper](https://doi.org/10.9734/ajess/2026/v52i93326) · [Achievements](https://alcebar-charles.vercel.app/achievements)
 
-**2026 · Capstone development**
+</details>
 
-Working on Gabay, an AR campus navigation project, and exploring practical mobile and hardware solutions through PyroWatch.
+<details>
+<summary><b>▸ neofetch</b> — my technology stack</summary>
 
-[Visit my portfolio and achievements](https://alcebar-charles.vercel.app/achievements)
-
-## 04 / My toolkit
-
-| Domain | Technologies |
+| Domain | Tools |
 | :--- | :--- |
-| Frontend | `React` `TypeScript` `JavaScript` `HTML` `CSS` `Tailwind CSS` |
-| Backend & data | `PHP` `Laravel` `MySQL` `Supabase` `REST APIs` |
-| Mobile & AR | `React Native` `Expo` `Unity` `ARCore` |
-| AI & hardware | `Gemini API` `Arduino` `IoT` |
-| Workflow | `Git` `GitHub` `Vite` `Vercel` `Bubble` |
-
-<details>
-<summary><b>How I approach projects</b></summary>
-
-```text
-Discover the problem
-        ↓
-Design the experience
-        ↓
-Build the application
-        ↓
-Test and improve
-        ↓
-Document what I learned
-```
-
-I care about clear interfaces, practical functionality and learning from each project.
+| Web | React · TypeScript · JavaScript · Tailwind CSS · HTML · CSS |
+| Backend | PHP · Laravel · MySQL · Supabase · REST APIs |
+| Mobile / AR | React Native · Expo · Unity · ARCore |
+| AI / IoT | Gemini API · Arduino |
+| Workflow | Git · GitHub · Vite · Vercel · Bubble |
 
 </details>
 
-## 05 / GitHub activity
+<details>
+<summary><b>▸ open lab/</b> — low-code experiments</summary>
+
+- **Nexcent:** community management landing page.
+- **Porchline:** social feed and member interactions.
+- **RELOX:** low-code commerce.
+- **SUBSYNC:** subscription tracking.
+
+[Visit my project archive](https://alcebar-charles.vercel.app/projects)
+
+</details>
+
+## Activity / 2025–2026
 
 <div align="center">
-
-<img src="./assets/github-stats.svg" width="100%" alt="Public repository statistics for repositories created in 2025–2026"/>
-
-[2025 activity](https://github.com/eywrungg?tab=overview&from=2025-01-01&to=2025-12-31) &nbsp; · &nbsp; [2026 activity](https://github.com/eywrungg?tab=overview&from=2026-01-01&to=2026-12-31)
-
+<img src="./assets/project-timeline.svg" width="100%" alt="Animated monthly public repository creation timeline, 2025–2026"/>
+<img src="./assets/github-stats.svg" width="100%" alt="Automatically refreshed public repository statistics"/>
 </div>
 
-<sub>Statistics cover public repositories created during 2025–2026, including this profile repository. Stars and forks are current totals for that group. The original SVG is refreshed by a workflow in this repository.</sub>
+[2025 GitHub contributions](https://github.com/eywrungg?tab=overview&from=2025-01-01&to=2025-12-31) · [2026 GitHub contributions](https://github.com/eywrungg?tab=overview&from=2026-01-01&to=2026-12-31)
+
+<sub>Timeline: public repository creation snapshot on 2026-12-10. Stats: current stars and forks for public repositories created in 2025–2026, including this profile. Not commit counts or a fabricated contribution graph.</sub>
 
 ---
 
 <div align="center">
 
-**Always learning. Always building.**
+**The next project is always another chance to learn.**
 
-Have a project, an idea, or something interesting to share?
-
-[Let's connect on LinkedIn](https://www.linkedin.com/in/charles0202/) &nbsp; · &nbsp; [Visit my portfolio](https://alcebar-charles.vercel.app/)
+[Leave a message in my guestbook](https://alcebar-charles.vercel.app/guestbook) · [Connect on LinkedIn](https://www.linkedin.com/in/charles0202/)
 
 </div>
